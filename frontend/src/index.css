@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+html,
+body {
+  @apply h-full m-0 p-0 bg-gray-50;
+}
+
+body {
+  @apply text-gray-900 font-sans;
+}
+
+button {
+  @apply transition-colors duration-200;
+}
+
+a {
+  @apply text-blue-600 hover:text-blue-700;
+}
